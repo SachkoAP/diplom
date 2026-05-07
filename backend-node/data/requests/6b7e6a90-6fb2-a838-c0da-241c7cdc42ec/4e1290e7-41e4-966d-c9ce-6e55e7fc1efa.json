@@ -1,0 +1,33 @@
+{
+  "id": "4e1290e7-41e4-966d-c9ce-6e55e7fc1efa",
+  "user_id": "6b7e6a90-6fb2-a838-c0da-241c7cdc42ec",
+  "title": "Приветствие",
+  "color": "#E2D9F3",
+  "created_at": 1777932496822,
+  "messages": [
+    {
+      "id": "2900b36c-fea2-abda-6b1d-ef5dcf1aceb6",
+      "role": "user",
+      "content": "Привет",
+      "timestamp": 1777932496822
+    },
+    {
+      "id": "20178238-69ce-5308-2f82-9e90f8082b73",
+      "role": "assistant",
+      "content": "Здравствуйте! Я - ваш AI-ассистент, специализирующийся на консультировании по ведению учета на платформе 1С:Предприятие. \n\nЧем могу вам помочь сегодня? Могу ответить на вопросы по настройке, работе с документами, отчетами, интеграциям и другим аспектам использования 1С:Предприятие.\n\nПожалуйста, уточните, по какому вопросу вам нужна помощь.",
+      "timestamp": 1777932506057,
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777932631275
+      },
+      "needs_escalation": true,
+      "escalation_reason": "Критически низкое качество ответа"
+    }
+  ]
+}

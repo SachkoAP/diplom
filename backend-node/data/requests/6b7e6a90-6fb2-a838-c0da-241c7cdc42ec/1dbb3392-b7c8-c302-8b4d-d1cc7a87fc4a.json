@@ -1,0 +1,33 @@
+{
+  "id": "1dbb3392-b7c8-c302-8b4d-d1cc7a87fc4a",
+  "user_id": "6b7e6a90-6fb2-a838-c0da-241c7cdc42ec",
+  "title": "Известный деятель культуры",
+  "color": "#C6EFCE",
+  "created_at": 1777987691246,
+  "messages": [
+    {
+      "id": "846558cf-0328-ef35-e08c-89b27d9532e6",
+      "role": "user",
+      "content": "Кто такой Сакчо Александр?",
+      "timestamp": 1777987691246
+    },
+    {
+      "id": "6b1756d8-8684-665f-3f43-9ee895598351",
+      "role": "assistant",
+      "content": "Я не нашел информации о человеке по имени Сакчо Александр в базе знаний. Возможно, это имя не связано с известными личностями, или информация о нем отсутствует в моих данных.\n\nЕсли у вас есть дополнительные сведения или контекст, пожалуйста, уточните, и я постараюсь помочь вам более точно.",
+      "timestamp": 1777987694686,
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 33,
+        "user_rating": null,
+        "user_rated_at": null
+      },
+      "needs_escalation": true,
+      "escalation_reason": "Критически низкое качество ответа"
+    }
+  ]
+}

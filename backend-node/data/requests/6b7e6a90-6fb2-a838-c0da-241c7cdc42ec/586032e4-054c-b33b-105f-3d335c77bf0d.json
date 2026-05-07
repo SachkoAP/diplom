@@ -1,0 +1,57 @@
+{
+  "id": "586032e4-054c-b33b-105f-3d335c77bf0d",
+  "user_id": "6b7e6a90-6fb2-a838-c0da-241c7cdc42ec",
+  "title": "Помощь с ответом",
+  "color": "#FFF2CC",
+  "created_at": 1777875705475,
+  "messages": [
+    {
+      "id": "ba5bca78-8a33-4bb6-96b8-225565db4288",
+      "role": "user",
+      "content": "Прошу помочь с отбетов",
+      "timestamp": 1777875705475
+    },
+    {
+      "id": "32e8d998-c59d-0fa4-b9c2-346bfacd07b2",
+      "role": "assistant",
+      "content": "Конечно, я готов помочь вам разобраться с вопросом. Однако, пожалуйста, уточните, о чём идёт речь — с какой ситуацией или ошибкой вы столкнулись в 1С:Предприятие. Это поможет мне дать более точный и полезный ответ.",
+      "timestamp": 1777875717514,
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 50,
+        "overall_quality": 28,
+        "user_rating": null,
+        "user_rated_at": null
+      },
+      "needs_escalation": true,
+      "escalation_reason": "Критически низкое качество ответа"
+    },
+    {
+      "id": "f9297222-a349-8181-2272-058bd44149c6",
+      "role": "user",
+      "content": "ЧТо такое валовая прибыль",
+      "timestamp": 1777875731548
+    },
+    {
+      "id": "9679ea43-4d81-baca-eda7-ba474c7d4221",
+      "role": "assistant",
+      "content": "Валовая прибыль — это разница между выручкой от продажи товаров (работ, услуг) и себестоимостью реализованных товаров (работ, услуг). \n\nФормула расчета валовой прибыли следующая:\n\n**Валовая прибыль = Выручка – Себестоимость реализованных товаров (работ, услуг)**\n\n### Пояснение:\n- **Выручка** — это сумма денег, полученная от продажи товаров или услуг.\n- **Себестоимость** — это затраты на производство или приобретение товаров (работ, услуг), которые были реализованы.\n\n### Пример:\nЕсли выручка за месяц составила 1 000 000 рублей, а себестоимость реализованных товаров — 600 000 рублей, то валовая прибыль будет:\n\n1 000 000 – 600 000 = 400 000 рублей.\n\nВаловая прибыль показывает, сколько денег осталось после покрытия прямых затрат на производство или приобретение товаров. Это важный показатель для оценки эффективности деятельности предприятия.\n\nЕсли вы работаете в 1С:Предприятие, валовая прибыль может отображаться в различных отчётах, например, в отчёте «Валовая прибыль» или в «Отчёте о прибылях и убытках» (контекст: [Отчет о прибылях и убытках](https://support.1c.ru/doc/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise/8.3.10/1c-enterprise",
+      "timestamp": 1777875825757,
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777932251530
+      },
+      "needs_escalation": true,
+      "escalation_reason": "Критически низкое качество ответа"
+    }
+  ]
+}

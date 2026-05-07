@@ -1,0 +1,773 @@
+{
+  "overall": {
+    "total_messages": 33,
+    "positive_ratings": 5,
+    "negative_ratings": 6,
+    "no_rating": 22,
+    "avg_similarity_score": 0.2921585926385946,
+    "avg_database_quality": 35.45454545454545,
+    "avg_model_quality": 56.06060606060606,
+    "avg_overall_quality": 45.06060606060606,
+    "user_satisfaction_rate": 45,
+    "escalations": 26,
+    "last_updated": 1778183216149
+  },
+  "daily_stats": [
+    {
+      "date": "2026-05-07",
+      "messages": 4,
+      "positive_ratings": 0,
+      "negative_ratings": 1,
+      "avg_database_quality": 77.5,
+      "avg_model_quality": 55,
+      "avg_overall_quality": 67.5,
+      "user_satisfaction": 0,
+      "escalations": [
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0.6282992834783532,
+            "has_relevant_docs": true,
+            "used_rag": true,
+            "database_quality": 70,
+            "answer_quality": 35,
+            "overall_quality": 39,
+            "user_rating": "negative",
+            "user_rated_at": 1778183216146
+          },
+          "timestamp": 1778183216149
+        }
+      ]
+    },
+    {
+      "date": "2026-05-05",
+      "messages": 16,
+      "positive_ratings": 0,
+      "negative_ratings": 0,
+      "avg_database_quality": 45.625,
+      "avg_model_quality": 53.75,
+      "avg_overall_quality": 49.5625,
+      "user_satisfaction": 0,
+      "escalations": [
+        {
+          "reason": "Низкое качество базы знаний и модели",
+          "severity": "medium",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 45,
+            "overall_quality": 26,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777984109561
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777984680007
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777984772534
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777985107829
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777987694688
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777990102422
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777990126711
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "messages": 13,
+      "positive_ratings": 5,
+      "negative_ratings": 5,
+      "avg_database_quality": 10,
+      "avg_model_quality": 59.23076923076923,
+      "avg_overall_quality": 32.61538461538461,
+      "user_satisfaction": 50,
+      "escalations": [
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777864445813
+        },
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 22,
+            "user_rating": "negative",
+            "user_rated_at": 1777864958453
+          },
+          "timestamp": 1777864958455
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777865667672
+        },
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 22,
+            "user_rating": "negative",
+            "user_rated_at": 1777865673349
+          },
+          "timestamp": 1777865673352
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777867498174
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777868424368
+        },
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 22,
+            "user_rating": "negative",
+            "user_rated_at": 1777868434578
+          },
+          "timestamp": 1777868434579
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777869043081
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777869095327
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777869189509
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 50,
+            "overall_quality": 28,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777875717524
+        },
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 50,
+            "overall_quality": 19,
+            "user_rating": "negative",
+            "user_rated_at": 1777875760455
+          },
+          "timestamp": 1777875760458
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777875825758
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777889159028
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777928936453
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777932506058
+        },
+        {
+          "reason": "Критически низкое качество ответа",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 33,
+            "user_rating": null,
+            "user_rated_at": null
+          },
+          "timestamp": 1777936180968
+        },
+        {
+          "reason": "Пользователь поставил негативную оценку",
+          "severity": "high",
+          "quality_metrics": {
+            "similarity_score": 0,
+            "has_relevant_docs": false,
+            "used_rag": false,
+            "database_quality": 10,
+            "answer_quality": 60,
+            "overall_quality": 22,
+            "user_rating": "negative",
+            "user_rated_at": 1777936608711
+          },
+          "timestamp": 1777936608712
+        }
+      ]
+    }
+  ],
+  "documents_usage": {
+    "9fbbf044-b4a6-450d-9652-55f366e83b54": {
+      "doc_id": "9fbbf044-b4a6-450d-9652-55f366e83b54",
+      "title": "Граф Сачко Адександр",
+      "used_count": 19,
+      "avg_similarity": 0.7106469926171239,
+      "positive_ratings": 0,
+      "negative_ratings": 0
+    },
+    "59c499f5-8486-4372-bbd9-6b9aac0bfdc9": {
+      "doc_id": "59c499f5-8486-4372-bbd9-6b9aac0bfdc9",
+      "title": "Вопросы от пользователей | DirectBank (прямой обмен с банком)",
+      "used_count": 3,
+      "avg_similarity": 0.6686716440779293,
+      "positive_ratings": 0,
+      "negative_ratings": 0
+    },
+    "9ae8e5f0-816c-4301-af6d-d0a7de038603": {
+      "doc_id": "9ae8e5f0-816c-4301-af6d-d0a7de038603",
+      "title": "Описание подключения | DirectBank (прямой обмен с банком)",
+      "used_count": 2,
+      "avg_similarity": 0.870846052391543,
+      "positive_ratings": 0,
+      "negative_ratings": 0
+    },
+    "550149ad-604b-4ceb-9a9c-c5c70543fd96": {
+      "doc_id": "550149ad-604b-4ceb-9a9c-c5c70543fd96",
+      "title": "Сценарии работы | DirectBank (прямой обмен с банком), Реализованные решения",
+      "used_count": 4,
+      "avg_similarity": 0.856570348255448,
+      "positive_ratings": 0,
+      "negative_ratings": 0
+    },
+    "6c66e2d4-f79c-4041-bc7f-a659c24c954a": {
+      "doc_id": "6c66e2d4-f79c-4041-bc7f-a659c24c954a",
+      "title": "Как начать использовать технологию DirectBank пользователям решений «1С»? | DirectBank (прямой обмен с банком)",
+      "used_count": 2,
+      "avg_similarity": 0.6301915321298479,
+      "positive_ratings": 0,
+      "negative_ratings": 0
+    }
+  },
+  "missing_knowledge": [
+    {
+      "question": "Что такое DirectBank?",
+      "similarity": 0,
+      "frequency": 2,
+      "first_asked": 1777868424367,
+      "last_asked": 1777869043068
+    },
+    {
+      "question": "Ау",
+      "similarity": 0,
+      "frequency": 2,
+      "first_asked": 1777865667671,
+      "last_asked": 1777889159027
+    },
+    {
+      "question": "Что такое 1С?",
+      "similarity": 0,
+      "frequency": 2,
+      "first_asked": 1777984680006,
+      "last_asked": 1777990102420
+    },
+    {
+      "question": "Как создать дкумент на основании",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777864445812,
+      "last_asked": 1777864445812
+    },
+    {
+      "question": "Где находится Закрытие месяца в интефейсе?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777867498173,
+      "last_asked": 1777867498173
+    },
+    {
+      "question": "Как его подключить?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777869095326,
+      "last_asked": 1777869095326
+    },
+    {
+      "question": "Не могу понять, где создать новый профиль обмена",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777869189508,
+      "last_asked": 1777869189508
+    },
+    {
+      "question": "Прошу помочь с отбетов",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777875717514,
+      "last_asked": 1777875717514
+    },
+    {
+      "question": "ЧТо такое валовая прибыль",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777875825757,
+      "last_asked": 1777875825757
+    },
+    {
+      "question": "ты тут?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777928936452,
+      "last_asked": 1777928936452
+    },
+    {
+      "question": "Привет",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777932506057,
+      "last_asked": 1777932506057
+    },
+    {
+      "question": "Как создать НДС?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777936180963,
+      "last_asked": 1777936180963
+    },
+    {
+      "question": "Товары не появились случайно?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777984109560,
+      "last_asked": 1777984109560
+    },
+    {
+      "question": "Что такое сервер 1С?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777984772533,
+      "last_asked": 1777984772533
+    },
+    {
+      "question": "Кто такой граф Сачко Александр?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777985107828,
+      "last_asked": 1777985107828
+    },
+    {
+      "question": "Кто такой Сакчо Александр?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777987694686,
+      "last_asked": 1777987694686
+    },
+    {
+      "question": "Кто такой Сачко Александр?",
+      "similarity": 0,
+      "frequency": 1,
+      "first_asked": 1777990126709,
+      "last_asked": 1777990126709
+    }
+  ],
+  "recent_ratings": [
+    {
+      "message_id": "d6c82173-4fda-48c4-9934-d9fb32a718a5",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0.6282992834783532,
+        "has_relevant_docs": true,
+        "used_rag": true,
+        "database_quality": 70,
+        "answer_quality": 35,
+        "overall_quality": 39,
+        "user_rating": "negative",
+        "user_rated_at": 1778183216146
+      },
+      "timestamp": 1778183216147
+    },
+    {
+      "message_id": "88ec550e-df37-fd10-470f-9895807151be",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 22,
+        "user_rating": "negative",
+        "user_rated_at": 1777936608711
+      },
+      "timestamp": 1777936608712
+    },
+    {
+      "message_id": "20178238-69ce-5308-2f82-9e90f8082b73",
+      "rating": "positive",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777932631275
+      },
+      "timestamp": 1777932631276
+    },
+    {
+      "message_id": "9679ea43-4d81-baca-eda7-ba474c7d4221",
+      "rating": "positive",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777932251530
+      },
+      "timestamp": 1777932251533
+    },
+    {
+      "message_id": "32e8d998-c59d-0fa4-b9c2-346bfacd07b2",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 50,
+        "overall_quality": 19,
+        "user_rating": "negative",
+        "user_rated_at": 1777875760455
+      },
+      "timestamp": 1777875760456
+    },
+    {
+      "message_id": "7b7c39e1-0dfc-ecb5-5e23-b059b05c38a5",
+      "rating": "positive",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777869427090
+      },
+      "timestamp": 1777869427090
+    },
+    {
+      "message_id": "ef34c77d-d157-c451-a220-66ec988bded8",
+      "rating": "positive",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777869424132
+      },
+      "timestamp": 1777869424133
+    },
+    {
+      "message_id": "e62959be-e4a0-42f7-15f3-8db46090d34f",
+      "rating": "positive",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 52,
+        "user_rating": "positive",
+        "user_rated_at": 1777869419772
+      },
+      "timestamp": 1777869419772
+    },
+    {
+      "message_id": "8120ef9e-5ab0-c6fb-76e7-189f3ecea1d1",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 22,
+        "user_rating": "negative",
+        "user_rated_at": 1777868434578
+      },
+      "timestamp": 1777868434578
+    },
+    {
+      "message_id": "1b20e8fe-a5a9-a970-069d-475e50cdd3a3",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 22,
+        "user_rating": "negative",
+        "user_rated_at": 1777865673349
+      },
+      "timestamp": 1777865673352
+    },
+    {
+      "message_id": "523908c7-2520-b6ca-8e48-f9ba5b1a2f22",
+      "rating": "negative",
+      "quality_metrics": {
+        "similarity_score": 0,
+        "has_relevant_docs": false,
+        "used_rag": false,
+        "database_quality": 10,
+        "answer_quality": 60,
+        "overall_quality": 22,
+        "user_rating": "negative",
+        "user_rated_at": 1777864958453
+      },
+      "timestamp": 1777864958454
+    }
+  ]
+}

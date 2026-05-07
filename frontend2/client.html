@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="keyword" content="">
+    <meta name="author" content="RAG Consultant">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.ico">
+    <title>RAG Консультант</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <!-- Vendors CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/vendors/css/vendors.min.css">
+    <link type="text/css" rel="stylesheet" href="assets/vendors/css/emojionearea.min.css">
+    <!-- Theme CSS -->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css">
+    <style>
+        /* === Полноэкранный режим без скролла === */
+        html, body {
+            height: 100vh !important;
+            overflow: hidden !important;
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+        body {
+            display: flex !important;
+            flex-direction: column !important;
+        }
+        /* Скрываем навигацию и хедер шаблона */
+        .nxl-navigation { display: none !important; }
+        .nxl-header { display: none !important; }
+        .nxl-container { padding-top: 0 !important; margin-left: 0 !important; }
+        .nxl-content.without-header { min-height: 100vh !important; }
+
+        /* Стили для списка сессий */
+        #sessionsList {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+        #sessionsList li {
+            border-bottom: 1px solid #f0f0f0;
+            transition: background 0.15s;
+        }
+        #sessionsList li:hover { background: #f9f9f9; }
+        #sessionsList li.active { background: #eef2ff; }
+
+        .session-row {
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            justify-content: space-between !important;
+            gap: 10px;
+            padding: 8px 0;
+            width: 100%;
+        }
+        .session-num-badge {
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 36px !important;
+            height: 36px !important;
+            min-width: 36px !important;
+            max-width: 36px !important;
+            border-radius: 50% !important;
+            color: #555 !important;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            flex-shrink: 0 !important;
+            user-select: none;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+        }
+        .session-theme {
+            flex: 1 1 0 !important;
+            min-width: 0;
+            font-size: 14px;
+            color: #888;
+            line-height: 1.45;
+            word-break: break-word;
+            overflow-wrap: break-word;
+        }
+
+        /* RAG badge */
+        .rag-badge {
+            background: #28a745;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            margin-left: 5px;
+        }
+
+        /* Кнопки оценки сообщений */
+        .message-rating {
+            display: inline-flex;
+            gap: 6px;
+            align-items: center;
+        }
+        .rating-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 13px;
+            color: #999;
+            padding: 0;
+        }
+        .rating-btn:hover:not(:disabled) { transform: scale(1.1); border-color: #999; }
+        .rating-btn:active:not(:disabled) { transform: scale(0.95); }
+        .rating-btn.rating-positive:hover:not(:disabled) { border-color: #28a745; background: #f0f9f3; color: #28a745; }
+        .rating-btn.rating-negative:hover:not(:disabled) { border-color: #dc3545; background: #fef5f5; color: #dc3545; }
+        .rating-btn.rated.rating-positive { border-color: #28a745; background: #28a745; color: white; }
+        .rating-btn.rated.rating-negative { border-color: #dc3545; background: #dc3545; color: white; }
+        .rating-btn:disabled { cursor: not-allowed; opacity: 0.7; }
+
+        /* Индикатор "Печатает..." */
+        .typing-bubble {
+            position: relative;
+            z-index: 5;
+            margin-top: -40px;
+            transition: opacity 0.3s ease, margin-top 0.3s ease;
+            pointer-events: none;
+        }
+        .typing-bubble-content {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 18px;
+            padding: 6px 14px 6px 6px;
+            margin-left: 15px;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.08);
+            font-size: 13px;
+            color: #888;
+        }
+        .typing-bubble-text { white-space: nowrap; }
+
+        /* Кнопка поддержки */
+        .btn-support {
+            background: #009646;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 25px;
+            font-size: 14px;
+            box-shadow: 0 2px 8px rgba(0,150,70,0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-support:hover { transform: scale(1.05); color: white; }
+
+        /* Приветственное сообщение */
+        .welcome-message {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .welcome-message h3 { font-size: 1.5rem; margin-bottom: 10px; }
+        .welcome-message p { color: #999; max-width: 500px; margin: 10px auto; }
+
+        /* Адаптация для мобильных */
+        @media (max-width: 768px) {
+            .content-sidebar-xl { width: 100% !important; max-width: 100% !important; }
+        }
+
+        /* Стили для модального окна поддержки */
+        #supportModal textarea { resize: vertical; font-size: 13px; line-height: 1.6; }
+
+        /* Кнопка "Новый вопрос" в сайдбаре */
+        .new-chat-btn { margin: 10px 15px; width: calc(100% - 30px); }
+
+        /* Стили для пустого списка сессий */
+        .empty-sessions { padding: 20px; text-align: center; color: #999; }
+
+        /* Стили для сообщений чата - как в шаблоне Duralux */
+        .single-chat-item .chat-content p { margin-bottom: 0; }
+        .single-chat-item .chat-content p + p { margin-top: 8px; }
+
+        /* === Растягиваем контент на всю высоту === */
+        .nxl-content { padding: 0 !important; overflow: hidden !important; height: 100vh !important; }
+        main.nxl-container { height: 100vh !important; overflow: hidden !important; }
+        .main-content {
+            height: 100vh !important;
+            max-height: 100vh !important;
+            overflow: hidden !important;
+            align-items: stretch !important;
+        }
+        .content-sidebar {
+            height: 100vh !important;
+            max-height: 100vh !important;
+            overflow-y: auto !important;
+            flex-shrink: 0 !important;
+        }
+        .content-area {
+            flex: 1 1 0 !important;
+            min-width: 0 !important;
+            height: 100vh !important;
+            max-height: 100vh !important;
+            display: flex !important;
+            flex-direction: column !important;
+            overflow: hidden !important;
+            min-height: 0 !important;
+        }
+        .content-area-header {
+            flex-shrink: 0 !important;
+            min-height: 0 !important;
+        }
+        .content-area-body {
+            flex: 1 1 0 !important;
+            overflow-y: auto !important;
+            min-height: 0 !important;
+            max-height: none !important;
+            padding: 20px !important;
+            background: #ffffff !important;
+        }
+        .sticky-bottom {
+            flex-shrink: 0 !important;
+            min-height: 0 !important;
+        }
+
+        /* === Кнопки оценки: круглые, серые === */
+        .rating-btn-custom {
+            width: 36px;
+            height: 36px;
+            min-width: 36px;
+            border-radius: 50%;
+            border: none;
+            background-color: #e8e8f0;
+            color: #666;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.2s ease, color 0.2s ease;
+            font-size: 16px;
+            padding: 0;
+            line-height: 1;
+        }
+        .rating-btn-custom:hover:not([disabled]).rating-positive { background-color: #28a745; color: white; }
+        .rating-btn-custom:hover:not([disabled]).rating-negative { background-color: #dc3545; color: white; }
+        .rating-btn-custom.voted-positive { background-color: #28a745 !important; color: white !important; }
+        .rating-btn-custom.voted-negative { background-color: #dc3545 !important; color: white !important; }
+        .rating-btn-custom[disabled] { cursor: not-allowed; }
+
+        /* === Глобальный цвет текста === */
+        body, p, span, div, a, h1, h2, h3, h4, h5, h6, label, td, th {
+            color: #62707E;
+        }
+        /* Исключения — белый текст на цветном фоне */
+        .bg-primary, .text-white, .btn-primary, .avatar-text.bg-primary,
+        .voted-positive, .voted-negative,
+        .badge { color: inherit; }
+
+        /* === Фон сайдбара и шапки чата === */
+        .content-sidebar,
+        .content-sidebar-header {
+            background: #F2F2F2 !important;
+        }
+        .content-area-header {
+            background: #F2F2F2 !important;
+        }
+
+        /* === Анимация "Печатает..." — точки появляются по одной, потом все исчезают === */
+        @keyframes typingFadeIn {
+            0%           { opacity: 0; transform: scale(0.6); }
+            15%          { opacity: 1; transform: scale(1);   }
+            75%          { opacity: 1; transform: scale(1);   }
+            92%, 100%    { opacity: 0; transform: scale(0.6); }
+        }
+        .typing-dot {
+            display: inline-block;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background-color: #62707E;
+            opacity: 0;
+            animation: typingFadeIn 1.5s infinite;
+        }
+        .typing-dot:nth-child(1) { animation-delay: 0s;    }
+        .typing-dot:nth-child(2) { animation-delay: 0.25s; }
+        .typing-dot:nth-child(3) { animation-delay: 0.5s;  }
+    </style>
+</head>
+
+<body>
+    <!--! ================================================================ !-->
+    <!--! [Start] Main Content !-->
+    <!--! ================================================================ !-->
+    <main class="nxl-container apps-container apps-chat">
+        <div class="nxl-content without-header nxl-full-content">
+            <!-- [ Main Content ] start -->
+            <div class="main-content d-flex">
+                <!-- [ Content Sidebar ] start - Список сессий -->
+                <div class="content-sidebar content-sidebar-xl">
+                    <div class="content-sidebar-header bg-white sticky-top hstack justify-content-between">
+                        <h4 class="fw-bolder mb-0">Мои запросы</h4>
+                        <button class="btn btn-primary btn-sm new-chat-btn" onclick="startNewSession()" style="background: #009646; border-color: #009646; width: auto; padding: 6px 15px;">
+                            <i class="feather-plus"></i> Новый вопрос
+                        </button>
+                    </div>
+                    <div class="content-sidebar-body">
+                        <div class="content-sidebar-items" id="sessionsContainer">
+                            <table class="table" id="sessionsTable">
+                                <tbody id="sessionsList">
+                                    <tr>
+                                        <td class="text-center empty-sessions">Нет вопросов</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <!-- [ Content Sidebar ] end -->
+
+                <!-- [ Main Area ] start - Чат -->
+                <div class="content-area">
+                    <!-- Заголовок чата -->
+                    <div class="content-area-header sticky-top">
+                        <div class="page-header-left hstack gap-4">
+                            <a href="javascript:void(0);" class="app-sidebar-open-trigger">
+                                <i class="feather-align-left fs-20"></i>
+                            </a>
+                            <a href="javascript:void(0);" class="d-flex align-items-center justify-content-center gap-3">
+                                <div class="avatar-text bg-primary text-white" style="width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;">AI</div>
+                                <div>
+                                    <div class="fw-bold" id="sessionTitle">RAG Консультант</div>
+                                    <div class="fs-12 text-muted" id="sessionSubtitle">Задайте свой вопрос</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Область сообщений -->
+                    <div class="content-area-body" id="chatMessagesContainer">
+                        <!-- Сообщения будут добавляться сюда динамически через client.js -->
+                    </div>
+
+                    <!-- Message Editor -->
+                    <div class="d-flex align-items-center justify-content-between border-top border-gray-5 bg-white sticky-bottom">
+                        <!-- Кнопка поддержки (появляется после негативной оценки) -->
+                        <div id="supportButtonContainer" style="display: none; padding: 10px 15px; text-align: center; width: 100%;">
+                            <button class="btn btn-support" onclick="openSupportModal()">
+                                <i class="feather-life-buoy"></i> Обратиться в поддержку
+                            </button>
+                        </div>
+
+                        <!-- Поле ввода (скрывается когда показывается кнопка поддержки) -->
+                        <div id="messageInputContainer" style="display: flex; align-items: center; width: 100%;">
+                            <input class="form-control border-0 emoji-picker" id="messageInput" placeholder="Введите сообщение..." 
+                                   onkeypress="handleKeyPress(event)" style="flex: 1; padding: 15px 20px;">
+                            <div class="border-start border-gray-5 send-message">
+                                <a href="javascript:void(0)" class="wd-60 d-flex align-items-center justify-content-center" 
+                                   onclick="sendMessage()" id="sendBtn" style="height: 59px">
+                                    <i class="feather-send"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END: Message Editor -->
+                </div>
+                <!-- [ Content Area ] end -->
+            </div>
+            <!-- [ Main Content ] end -->
+        </div>
+    </main>
+    <!--! ================================================================ !-->
+    <!--! [End] Main Content !-->
+    <!--! ================================================================ !-->
+
+    <!-- Модальное окно обращения в поддержку -->
+    <div id="supportModal" class="modal fade" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title"><i class="feather-life-buoy"></i> Обращение в поддержку</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="supportForm">
+                        <div class="mb-3">
+                            <label class="form-label">Тема</label>
+                            <input type="text" class="form-control" id="supportSubject" readonly>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Сообщение</label>
+                            <textarea class="form-control" id="supportMessage" rows="12" placeholder="Можете добавить дополнительную информацию..."></textarea>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                    <button type="button" class="btn btn-primary" onclick="sendSupportRequest()" style="background: #009646; border-color: #009646;">
+                        <i class="feather-send"></i> Отправить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--! ================================================================ !-->
+    <!--! Footer Script !-->
+    <!--! ================================================================ !-->
+    <!-- Vendors JS -->
+    <script src="assets/vendors/js/vendors.min.js"></script>
+    <!-- vendors.min.js {always must need to be top} -->
+    <!-- Apps Init -->
+    <script src="assets/js/common-init.min.js"></script>
+    <!-- apps-chat-init отключён: мы используем свою логику управления чатом -->
+    <!-- Theme Customizer -->
+    <script src="assets/js/theme-customizer-init.min.js"></script>
+
+    <!-- Polyfill для btoa/atob с поддержкой кириллицы -->
+    <script>
+    (function() {
+      function utf8_to_b64(str) {
+        try { return btoa(unescape(encodeURIComponent(str))); }
+        catch (e) { console.warn('btoa Unicode fallback failed:', e); return ''; }
+      }
+      function b64_to_utf8(str) {
+        try { return decodeURIComponent(escape(atob(str))); }
+        catch (e) { console.warn('atob Unicode fallback failed:', e); return ''; }
+      }
+      if (typeof window !== 'undefined') {
+        window.btoaUnicode = utf8_to_b64;
+        window.atobUnicode = b64_to_utf8;
+        const originalBtoa = window.btoa;
+        const originalAtob = window.atob;
+        window.btoa = function(str) {
+          try { return originalBtoa(str); }
+          catch (e) { console.warn('btoa Latin1 failed, using Unicode:', e.message); return utf8_to_b64(str); }
+        };
+        window.atob = function(str) {
+          try { return originalAtob(str); }
+          catch (e) { console.warn('atob failed, using Unicode fallback:', e.message); return b64_to_utf8(str); }
+        };
+        if (typeof TextEncoder === 'undefined') {
+          window.TextEncoder = function() {
+            this.encode = function(str) {
+              const utf8 = [];
+              for (let i = 0; i < str.length; i++) {
+                const code = str.charCodeAt(i);
+                if (code < 0x80) { utf8.push(code); }
+                else if (code < 0x800) { utf8.push(0xc0 | (code >> 6), 0x80 | (code & 0x3f)); }
+                else { utf8.push(0xe0 | (code >> 12), 0x80 | ((code >> 6) & 0x3f), 0x80 | (code & 0x3f)); }
+              }
+              return new Uint8Array(utf8);
+            };
+          };
+        }
+        if (!String.prototype.padStart) {
+          String.prototype.padStart = function(targetLength, padString) {
+            targetLength = Math.floor(targetLength) || 0;
+            if (targetLength < this.length) return String(this);
+            padString = padString ? String(padString) : ' ';
+            const pad = targetLength - this.length;
+            return padString.repeat(Math.ceil(pad / padString.length)).slice(0, pad) + String(this);
+          };
+        }
+      }
+    })();
+    if (typeof encodeURIComponent !== 'undefined') {
+      window.encodeRussian = function(str) {
+        try { return encodeURIComponent(str).replace(/%20/g, '+'); }
+        catch (e) { console.warn('encodeURIComponent failed:', e); return str; }
+      };
+    }
+    if (typeof console === 'undefined') {
+      window.console = { log: function() {}, warn: function() {}, error: function() {}, info: function() {}, debug: function() {} };
+    }
+    </script>
+
+    <!-- Client JS -->
+    <script src="js/client.js"></script>
+</body>
+
+</html>

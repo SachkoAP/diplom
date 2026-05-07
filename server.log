@@ -1,0 +1,10 @@
+✅ Storage directories initialized
+👤 Current user: 6b7e6a90-6fb2-a838-c0da-241c7cdc42ec
+✅ Settings loaded from file
+✅ Loaded 8 documents from file
+🚀 RAG Консультант запущен на http://localhost:8000
+📊 Админка: http://localhost:8000/admin
+💬 Ollama: http://localhost:11434
+🧠 LLM: qwen3-coder:latest
+🔤 Embedding: nomic-embed-text
+✅ Settings saved

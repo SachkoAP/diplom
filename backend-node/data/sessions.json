@@ -1,0 +1,11 @@
+{
+  "sessions": [
+    {
+      "session_id": "1b114ee5-bb51-65ec-4e06-e5bab8fc14fd",
+      "user_id": "6b7e6a90-6fb2-a838-c0da-241c7cdc42ec",
+      "type": "client",
+      "created_at": 1777987591795,
+      "last_activity": 1777987691242
+    }
+  ]
+}
